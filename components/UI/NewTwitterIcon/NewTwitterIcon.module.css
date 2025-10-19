@@ -1,0 +1,16 @@
+.twitter_icon {
+	width: 31.27px;
+	height: 31.27px;
+	background-color: var(--white);
+	border-radius: 50%;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.twitter_icon svg {
+	width: 17px !important;
+	height: 17px !important;
+	stroke: var(--primary);
+	margin-right: 0 !important;
+}

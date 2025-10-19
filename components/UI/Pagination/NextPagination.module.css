@@ -1,0 +1,46 @@
+.pagination_wrapper form {
+	display: none;
+}
+
+.pagination_wrapper nav ul {
+	display: flex;
+	flex-wrap: wrap;
+}
+
+.pagination_wrapper nav ul a {
+	width: 40px;
+	height: 40px;
+	border: 1px solid var(--gray-border);
+	border-radius: 5px;
+	display: inline-flex;
+	justify-content: center;
+	align-items: center;
+	transition: none;
+}
+
+.pagination_wrapper nav ul a:hover {
+	border-color: var(--primary);
+	color: var(--primary);
+}
+
+.pagination_wrapper nav ul li {
+	margin-right: 0.25rem;
+}
+
+/* .pagination_wrapper nav ul a[aria-current='true'] {
+	background-color: var(--secondary);
+	color: var(--white);
+	border-color: var(--secondary);
+}
+
+.pagination_wrapper nav ul a[aria-current='true']:hover {
+	background-color: var(--secondary);
+	color: var(--white);
+} */
+
+@media all and (max-width: 768px) {
+	.pagination_wrapper nav ul a {
+		width: 30px;
+		height: 30px;
+	}
+}

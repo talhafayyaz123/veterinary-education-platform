@@ -1,0 +1,79 @@
+.list_container {
+	position: relative;
+	border-radius: 7.5px;
+	z-index: 5;
+}
+
+.val_wrapper {
+	position: relative;
+	padding: 0.65rem;
+	border-radius: 7.5px;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	cursor: pointer;
+	height: 45px;
+}
+
+.val_wrapper svg {
+	width: 17.5px;
+}
+
+.list_wrapper {
+	border-radius: 7.5px;
+	max-height: 250px;
+	overflow-x: hidden;
+	overflow-y: scroll;
+	position: absolute;
+	top: 3.5rem;
+	padding: 0 1rem;
+	background-color: var(--white);
+	left: 0;
+	width: 100%;
+	visibility: hidden;
+	opacity: 0;
+	transform: translateY(10px);
+}
+
+.list_container:focus-visible {
+	outline: 1px solid var(--primary);
+	border-color: var(--white) !important;
+}
+
+.show_select_menu {
+	visibility: visible;
+	opacity: 1;
+	-webkit-transform: translateY(0);
+	-moz-transform: translateY(0);
+	-ms-transform: translateY(0);
+	-o-transform: translateY(0);
+	transform: translateY(0);
+}
+
+.searh_wrapper {
+	display: flex;
+	align-items: center;
+	margin-top: 1rem;
+	padding: 0.5rem;
+
+	-webkit-border-radius: 7.5px;
+	-moz-border-radius: 7.5px;
+	-ms-border-radius: 7.5px;
+	-o-border-radius: 7.5px;
+	border-radius: 7.5px;
+}
+
+.searh_wrapper svg {
+	min-width: 20px;
+	max-width: 20px;
+}
+
+.searh_wrapper input {
+	width: 100%;
+	font-size: 12px;
+}
+
+.no_data {
+	font-size: 14px;
+	margin-top: 1rem;
+}

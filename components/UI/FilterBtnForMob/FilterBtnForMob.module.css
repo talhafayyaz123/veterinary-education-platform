@@ -1,0 +1,56 @@
+/* .filter_sidebar, */
+.wrapper {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	border-bottom: 1px solid var(--gray-border);
+	padding-bottom: 1rem;
+}
+
+.wrapper button {
+	background-color: transparent;
+	padding: 0;
+}
+
+.filter_btn_wrapper {
+	display: none;
+	width: 100%;
+}
+
+.filter {
+	margin-bottom: 1rem;
+}
+
+.filter_sidebar {
+	left: initial;
+	right: 0;
+	width: 100%;
+	background-color: transparent;
+}
+
+.inner_wrapper {
+	width: 100%;
+}
+
+.close_sidebar {
+	position: sticky;
+	top: 10px;
+	width: 40px;
+	height: 40px;
+	z-index: 10;
+	margin-top: 10px;
+	cursor: pointer;
+}
+
+@media all and (max-width: 1024px) {
+	.filter_sidebar {
+		display: inline-flex;
+		transform: translateX(100%);
+	}
+
+	.filter_btn_wrapper {
+		display: inline-flex;
+		justify-content: flex-end;
+		width: 100%;
+	}
+}

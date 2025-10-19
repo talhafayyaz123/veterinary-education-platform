@@ -1,0 +1,26 @@
+User-agent: *
+Disallow: 
+
+# Disallow crawling relative pages
+
+Disallow: /dashboard
+Disallow: /dashboard/*
+Disallow: /cart
+Disallow: /checkout
+Disallow: /blogs?page=*
+Disallow: /news?page=*
+Disallow: /resources/conferences?page=*
+Disallow: /resources/educational-programs?page=*
+Disallow: /webinars?page=*
+Disallow: /resources/associations?page=*
+Disallow: /jobs?page=*
+
+Sitemap: https://www.vetandtech.com/sitemap.xml
+Sitemap: https://www.vetandtech.com/page-sitemap.xml
+Sitemap: https://www.vetandtech.com/blogs-sitemap.xml
+Sitemap: https://www.vetandtech.com/resources-sitemap.xml
+Sitemap: https://www.vetandtech.com/speakers-sitemap.xml
+Sitemap: https://www.vetandtech.com/webinars-sitemap.xml
+Sitemap: https://www.vetandtech.com/news-sitemap.xml
+Sitemap: https://www.vetandtech.com/images-sitemap.xml
+

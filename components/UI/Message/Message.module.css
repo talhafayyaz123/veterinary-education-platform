@@ -1,0 +1,39 @@
+.wrapper {
+	display: flex;
+	align-items: center;
+	padding: 0.5rem 1rem;
+	margin-bottom: 1rem;
+	border-radius: 7.5px;
+	-webkit-border-radius: 7.5px;
+	-moz-border-radius: 7.5px;
+	-ms-border-radius: 7.5px;
+	-o-border-radius: 7.5px;
+	width: 100%;
+	line-height: 1.3;
+}
+
+.success {
+	background-color: var(--lite-green);
+	color: var(--green);
+}
+
+.error {
+	background-color: var(--lite-red);
+	color: var(--red);
+}
+
+.wrapper svg {
+	min-width: 25px;
+	max-width: 25px;
+	margin-right: 1rem;
+}
+
+.signin_suc {
+	background-color: var(--white);
+	color: var(--green);
+}
+
+.signin_error {
+	background-color: var(--white);
+	color: var(--red);
+}

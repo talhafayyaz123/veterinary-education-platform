@@ -1,0 +1,68 @@
+.pet_card {
+	/* padding: 1rem; */
+	/* height: 200px; */
+	border: 1px solid var(--gray-border);
+	position: relative;
+	padding-bottom: 60px;
+	/* display: flex;
+	flex-direction: column;
+	justify-content: center; */
+}
+
+.pet_card:hover {
+	opacity: 0.75;
+}
+
+.education_card:hover {
+	box-shadow: 0 6px 18px var(--dark-shadow);
+}
+
+.wrapper {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	width: 100%;
+}
+
+.img_wrapper {
+	position: relative;
+	width: 100%;
+	height: auto;
+	padding-top: 100%;
+	overflow: hidden;
+}
+
+.img_wrapper img {
+	border-radius: 15px;
+	-webkit-border-radius: 15px;
+	-moz-border-radius: 15px;
+	-ms-border-radius: 15px;
+	-o-border-radius: 15px;
+}
+
+.petDetail {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 1rem;
+	text-align: center;
+	padding: 1rem;
+}
+
+.pet_month {
+	position: absolute;
+	left: 0;
+	bottom: 0;
+	width: 100%;
+	padding: 1rem;
+	text-align: center;
+	border-top: 1px solid var(--gray-border);
+	font-family: 'poppins';
+	font-weight: 500;
+	font-size: var(--h5);
+}
+
+@media all and (max-width: 768px) {
+	.pet_card {
+		padding-bottom: 70px;
+	}
+}

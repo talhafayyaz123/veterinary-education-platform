@@ -1,0 +1,67 @@
+.speaker_card {
+	background-color: var(--white);
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	padding: 1.5rem 0.75rem;
+	border-radius: 20px;
+	-webkit-border-radius: 20px;
+	-moz-border-radius: 20px;
+	-ms-border-radius: 20px;
+	-o-border-radius: 20px;
+	width: 100%;
+	max-width: 300px;
+	text-align: center;
+}
+
+.speaker_card:hover .img_wrapper {
+	transform: translateY(-10px);
+	-webkit-transform: translateY(-10px);
+	-moz-transform: translateY(-10px);
+	-ms-transform: translateY(-10px);
+	-o-transform: translateY(-10px);
+}
+
+.img_wrapper {
+	position: relative;
+	border-radius: 50%;
+	-webkit-border-radius: 50%;
+	-moz-border-radius: 50%;
+	-ms-border-radius: 50%;
+	-o-border-radius: 50%;
+	width: 150px;
+	height: 150px;
+}
+
+.img_wrapper img {
+	border-radius: 50%;
+	-webkit-border-radius: 50%;
+	-moz-border-radius: 50%;
+	-ms-border-radius: 50%;
+	-o-border-radius: 50%;
+}
+
+.name {
+	margin-top: 1.5rem;
+	font-size: var(--h4);
+	line-height: 1.1;
+	font-family: 'poppins';
+	font-weight: 500;
+}
+
+.role {
+	color: var(--gray);
+	margin-top: 0.25rem;
+}
+
+.institute {
+	margin-top: 0.25rem;
+}
+
+@media all and (max-width: 768px) {
+	.img_wrapper {
+		width: 100px;
+		height: 100px;
+	}
+}

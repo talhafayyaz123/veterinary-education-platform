@@ -1,0 +1,126 @@
+.modal_container {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.modal_wrapper {
+	position: relative;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	width: 100%;
+	max-width: 900px;
+	z-index: -1;
+	transform: translateY(-50px);
+	-webkit-transform: translateY(-50px);
+	-moz-transform: translateY(-50px);
+	-ms-transform: translateY(-50px);
+	-o-transform: translateY(-50px);
+	opacity: 0;
+}
+
+.gradient {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 150px;
+	background-image: linear-gradient(to bottom, #eedaf8, #f0e4fb, #f4edfd, #f9f6fe, #ffffff);
+	border-top-right-radius: 15px;
+	border-top-left-radius: 15px;
+}
+
+.secondary_gradient {
+	/* background-image: linear-gradient(to bottom, #8571ed, #a594f4, #c3b7f9, #e1dbfd, #ffffff); */
+	background-image: linear-gradient(to bottom, #d2c9fb, #ddd6fc, #e8e4fd, #f4f1fe, #ffffff);
+}
+
+.modal_inner_wrapper {
+	width: 100%;
+	/* max-width: 900px; */
+	max-height: 80vh;
+	overflow-x: hidden;
+	overflow-y: auto;
+	position: relative;
+}
+
+.video_modal,
+.video_modal .modal_inner_wrapper {
+	overflow: hidden;
+	border-radius: 15px;
+}
+
+.video_modal {
+	overflow: initial;
+}
+
+.iframe_container {
+	overflow: hidden !important;
+}
+
+.modal_cls_wrapper::before {
+	content: '';
+	width: 35px;
+	height: 35px;
+	background-color: rgba(0, 0, 0, 0.5);
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+	border-radius: 50%;
+	z-index: -1;
+}
+
+.iframe_close::before {
+	background-color: rgba(255, 255, 255, 0.5);
+}
+
+.modal_cls_wrapper {
+	position: absolute;
+	top: -1rem;
+	right: -15px;
+	width: 30px;
+	height: 30px;
+	padding: 5px;
+	cursor: pointer;
+	z-index: 10;
+}
+
+.modal_cls_wrapper:hover {
+	transform: rotate(90deg);
+	-webkit-transform: rotate(90deg);
+	-moz-transform: rotate(90deg);
+	-ms-transform: rotate(90deg);
+	-o-transform: rotate(90deg);
+}
+
+.iframe_height {
+	position: relative;
+	height: 100%;
+	max-height: 500px;
+}
+
+.survey_modal {
+	height: max-content !important;
+}
+
+@media all and (max-width: 1024px) {
+	.modal_wrapper {
+		max-width: 90%;
+	}
+}
+
+@media all and (max-width: 576px) {
+	.modal_cls_wrapper {
+		right: 0;
+		top: -35px;
+	}
+}
+
+@media all and (max-height: 600px) and (orientation: landscape) {
+	.modal_wrapper {
+		min-height: initial !important;
+		height: 80vh;
+	}
+}

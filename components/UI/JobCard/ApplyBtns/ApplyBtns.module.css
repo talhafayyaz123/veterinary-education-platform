@@ -1,0 +1,8 @@
+.applied_btn,
+.apply_btn {
+	margin-right: 1rem;
+}
+
+.applied_btn {
+	cursor: not-allowed;
+}

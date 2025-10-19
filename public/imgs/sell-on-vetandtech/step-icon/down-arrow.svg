@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="13.226" height="46.783" viewBox="0 0 13.226 46.783">
+  <defs>
+    <radialGradient id="radial-gradient" cx="-0.057" cy="0" r="2.226" gradientTransform="matrix(0.984, 0.179, 0.095, -0.521, -0.001, 0.01)" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#bf2ed1"/>
+      <stop offset="0.226" stop-color="#ab45db"/>
+      <stop offset="0.456" stop-color="#9f53e1"/>
+      <stop offset="0.648" stop-color="#9162e7"/>
+      <stop offset="0.833" stop-color="#8571ed"/>
+      <stop offset="1" stop-color="#7286f5"/>
+    </radialGradient>
+  </defs>
+  <path id="Path_8520" data-name="Path 8520" d="M1071.161,343.812a6.1,6.1,0,0,0-4.609-5.9V320.88h-3.006v17.027a6.086,6.086,0,0,0,0,11.809v16.946h3.006V349.717A6.1,6.1,0,0,0,1071.161,343.812Z" transform="translate(-1058.435 -320.38)" stroke="rgba(0,0,0,0)" stroke-width="1" fill="url(#radial-gradient)"/>
+</svg>

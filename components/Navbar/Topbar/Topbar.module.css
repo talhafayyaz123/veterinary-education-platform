@@ -1,0 +1,48 @@
+.top_bar_container {
+	background-color: var(--lite-dark-primary);
+	padding: 0.5rem 0;
+}
+
+.top_bar_wrapper {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+.social_links_wrapper {
+	display: flex;
+	align-items: center;
+}
+
+.social_links_wrapper a {
+	margin-right: 1rem;
+	display: flex;
+	align-items: center;
+}
+
+.social_links_wrapper a:hover {
+	opacity: 0.75;
+	transform: translateY(-5px);
+	-webkit-transform: translateY(-5px);
+	-moz-transform: translateY(-5px);
+	-ms-transform: translateY(-5px);
+	-o-transform: translateY(-5px);
+}
+
+.track_order_wrapper {
+	display: flex;
+	align-items: center;
+	font-size: 12px;
+}
+
+.track_order_wrapper svg {
+	margin-right: 10px;
+}
+
+.track_order_wrapper:hover svg {
+	margin-right: 3px;
+}
+
+.track_order_wrapper:hover div {
+	opacity: 0.75;
+}

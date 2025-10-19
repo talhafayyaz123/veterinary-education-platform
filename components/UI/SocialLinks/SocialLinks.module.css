@@ -1,0 +1,35 @@
+.social_links_wrapper {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	align-items: center;
+}
+
+.social_links_wrapper li {
+	width: 31.27px;
+	height: 31.27px;
+}
+
+.social_links_wrapper li:not(:last-of-type) {
+	margin-right: 1rem;
+}
+
+.social_links_wrapper a:hover {
+	opacity: 0.75;
+	transform: translateY(-5px);
+	-webkit-transform: translateY(-5px);
+	-moz-transform: translateY(-5px);
+	-ms-transform: translateY(-5px);
+	-o-transform: translateY(-5px);
+}
+
+.youtube_icon {
+	background-color: var(--white);
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	width: 31.27px;
+	height: 31.27px;
+	padding: 6.5px;
+	margin-right: 0;
+}

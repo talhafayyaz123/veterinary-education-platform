@@ -1,0 +1,49 @@
+.img_outer_wrapper {
+	width: 100%;
+	/* opacity: 0.5; */
+}
+
+.img_wrapper {
+	position: relative;
+	width: 100%;
+	padding-top: 60.01%;
+	background-color: var(--gray-section);
+	opacity: 0.5;
+}
+
+.img_wrapper img {
+	border-top-left-radius: 15px;
+	border-top-right-radius: 15px;
+}
+.news_card {
+	position: relative;
+}
+
+.news_card:hover .img_wrapper {
+	opacity: 0.75;
+}
+
+.news_info {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	color: var(--white);
+	padding: 0.5rem 1rem;
+}
+
+.news_info button {
+	padding: 0 !important;
+	background-color: transparent;
+	color: var(--white);
+}
+.title {
+	position: absolute;
+	top: 3rem !important;
+	left: 1rem !important;
+	width: 60%;
+	font-size: var(--h5) !important;
+	font-family: 'poppins';
+	font-weight: 500;
+	color: var(--white);
+	z-index: 4;
+}

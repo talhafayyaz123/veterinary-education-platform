@@ -1,0 +1,83 @@
+.nav_bottom_bar_container {
+	/* position: fixed; */
+	/* bottom: 0; */
+	/* top: 0;
+	left: 0;
+	z-index: 10; */
+	/* background-color: var(--white); */
+	/* box-shadow: 1px -15px 15px 0px rgba(0, 0, 0, 0.1); */
+	/* padding-top: 1rem;
+	padding-bottom: 1rem;
+	display: flex;
+	justify-content: space-evenly; */
+	margin-left: 1.5rem;
+}
+
+.icon_wrapper {
+	position: relative;
+	display: flex;
+	align-items: center;
+	cursor: pointer;
+}
+
+.icon_wrapper svg {
+	width: 30px;
+	/* margin-right: 5px; */
+}
+
+.badge {
+	position: absolute;
+	top: 0;
+	right: 0;
+	width: 20px;
+	height: 20px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	-webkit-border-radius: 50%;
+	-moz-border-radius: 50%;
+	-ms-border-radius: 50%;
+	-o-border-radius: 50%;
+	border-radius: 50%;
+	font-size: 12px;
+}
+
+@media all and (min-width: 1301px) {
+	.nav_bottom_bar_container {
+		display: none;
+	}
+}
+
+@media all and (max-width: 768px) {
+	.nav_bottom_bar_container {
+		padding-top: 0.5rem;
+		padding-bottom: 0.5rem;
+	}
+
+	.icon_wrapper {
+		flex-direction: column;
+	}
+
+	.badge {
+		right: -0.25rem;
+	}
+
+	.icon_wrapper svg {
+		width: 25px;
+	}
+}
+
+@media all and (max-width: 576px) {
+	.nav_bottom_bar_container {
+		margin-left: 1rem;
+	}
+
+	.icon_wrapper svg {
+		width: 20px;
+	}
+
+	.badge {
+		right: -0.5rem;
+		font-size: 10px;
+	}
+}

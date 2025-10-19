@@ -1,0 +1,39 @@
+.profile_wrapper {
+  position: absolute;
+  top: 2.25rem;
+  right: 0;
+  min-width: 150px;
+  max-width: 150px;
+  width: 100%;
+  border-radius: 10px;
+  -webkit-border-radius: 10px;
+  -moz-border-radius: 10px;
+  -ms-border-radius: 10px;
+  -o-border-radius: 10px;
+}
+
+.link_wrapper {
+  padding: 0.5rem 0;
+}
+
+.profile_link {
+  background-color: transparent !important;
+  padding: 0.5rem 1rem;
+  width: 100%;
+  cursor: pointer;
+  color: var(--gray) !important;
+  transition: none !important;
+}
+
+.profile_link:hover {
+  background-color: var(--alpha-secondary) !important;
+  color: var(--secondary) !important;
+}
+
+.show_profile_menu {
+  transform: scale(1) !important;
+  -webkit-transform: scale(1) !important;
+  -moz-transform: scale(1) !important;
+  -ms-transform: scale(1) !important;
+  -o-transform: scale(1) !important;
+}

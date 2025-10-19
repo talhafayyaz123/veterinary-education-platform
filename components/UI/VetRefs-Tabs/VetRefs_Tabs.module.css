@@ -1,0 +1,35 @@
+.tab_wrapper {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.tab {
+	position: relative;
+	border-radius: 0;
+	border: none;
+	background-color: var(--white);
+	transition: none;
+}
+
+.tab::before {
+	content: '';
+	position: absolute;
+	bottom: 0;
+	left: 0;
+	width: 100%;
+	height: 3px;
+	background-color: var(--after-gradient);
+}
+
+.no_border::before {
+	height: 0 !important;
+}
+
+.tab:hover:not(.active) {
+	background-color: rgba(171, 69, 219, 0.1);
+}
+
+.active {
+	background-color: var(--after-gradient);
+}

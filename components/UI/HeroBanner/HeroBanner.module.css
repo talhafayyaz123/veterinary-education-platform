@@ -1,0 +1,226 @@
+.header_wrapper {
+	position: relative;
+	display: grid;
+	grid-template-columns: repeat(2, 1fr);
+	gap: 1rem;
+	z-index: 2;
+}
+
+.webinar_listing {
+	align-items: center;
+}
+
+.single_col {
+	grid-template-columns: 1fr;
+	text-align: center;
+	align-content: center;
+	justify-items: center;
+}
+
+.single_col .header_content {
+	align-items: center;
+}
+
+.single_col h1 {
+	max-width: 1000px;
+}
+
+.single_col p {
+	max-width: 650px;
+	margin-left: auto;
+	margin-right: auto;
+}
+
+.single_col h1 {
+	line-height: 1.3;
+}
+
+.vet_about {
+	justify-items: self-start !important;
+}
+
+.header_content {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+}
+
+.header_content p {
+	margin-top: 0.5rem;
+}
+
+.h1,
+.h5 {
+	font-size: var(--h5) !important;
+	margin-bottom: 1rem;
+	border-bottom: 1px solid var(--white);
+	width: max-content;
+}
+
+.webinar_title {
+	font-size: var(--h1) !important;
+}
+
+.landing_vet360_title {
+	color: var(--black);
+}
+.img_wrapper {
+	position: relative;
+	z-index: 2;
+}
+
+.btn {
+	background-color: var(--terqois);
+	margin-top: 2rem;
+}
+
+.btn:hover {
+	background-color: var(--lite-terqois);
+}
+
+.speaker_img_wrapper {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	height: max-content;
+}
+
+.create_wrapper::before {
+	content: '';
+	position: absolute;
+	bottom: 50%;
+	right: 50%;
+	transform: translate(50%, 50%);
+	width: 157px;
+	height: 157px;
+	z-index: 0;
+	border-radius: 50%;
+	background-image: linear-gradient(to right bottom, #bf2ed1, #b937d5, #b33fd8, #ad46db, #a74cde, #a054e2, #9a5be6, #9362e9, #8a6cee, #8176f1, #797ef3, #7286f5);
+}
+
+.create_wrapper {
+	position: absolute;
+	bottom: -75px;
+	right: 5%;
+	width: 150px;
+	height: 150px;
+}
+
+.create_wrapper:hover {
+	transform: scale(1.075);
+}
+
+.create_wrapper a {
+	position: relative;
+	background-color: var(--black);
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	z-index: 3;
+	width: 100%;
+	height: 100%;
+	text-align: center;
+	cursor: pointer;
+}
+
+.create_wrapper a div {
+	font-family: 'poppins';
+	font-weight: 500;
+	font-size: var(--h5);
+	width: 100%;
+	height: 100%;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	text-align: center;
+}
+
+.sml_img {
+	max-width: 125px;
+	margin-bottom: 0.5rem;
+}
+
+.info {
+	max-width: 500px;
+}
+
+.header_content p a {
+	font-weight: 600;
+}
+
+.past_webinar {
+	background-color: var(--new-orange);
+}
+
+.past_webinar:hover {
+	background-color: var(--lite-orange);
+}
+
+@media all and (min-width: 1441px) {
+	.hero_banner {
+		padding-top: 31.25%;
+	}
+}
+
+@media all and (max-width: 1024px) {
+	.hero_banner {
+		padding-top: 39%;
+	}
+}
+
+@media all and (max-width: 768px) {
+	.header_content {
+		align-items: center;
+	}
+
+	.header_wrapper {
+		grid-template-columns: 1fr;
+		text-align: center;
+		gap: 3rem;
+		justify-items: center;
+	}
+
+	.img_wrapper {
+		max-width: 450px;
+	}
+
+	.create_wrapper::before {
+		width: 130px;
+		height: 130px;
+	}
+
+	.create_wrapper {
+		width: 125px;
+		height: 125px;
+		bottom: -62.5px;
+	}
+
+	.create_wrapper a div {
+		width: 80%;
+	}
+
+	.info {
+		max-width: 100%;
+	}
+}
+
+@media all and (max-width: 576px) {
+	.hero_banner {
+		padding-top: 0;
+	}
+
+	.heading_wrapper {
+		display: block;
+	}
+
+	.create_wrapper::before {
+		width: 115px;
+		height: 115px;
+	}
+
+	.create_wrapper {
+		width: 110px;
+		height: 110px;
+		bottom: -55px;
+	}
+}

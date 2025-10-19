@@ -1,0 +1,257 @@
+.name_wrapper {
+	display: flex;
+	align-items: center;
+	padding: 2rem;
+	padding-bottom: 0;
+}
+
+.pop_wrapper {
+	position: relative;
+	z-index: 10 !important;
+}
+
+.popup_msg {
+	position: fixed;
+	top: 7rem;
+	right: 30px;
+	background-color: var(--white);
+	padding: 0.65rem;
+	border-radius: 10px;
+	color: var(--green);
+	transform: translateX(200px);
+	opacity: 0;
+	transition: all 0.7s cubic-bezier(0.87, -0.41, 0.19, 1.44);
+}
+
+.active_msg {
+	opacity: 1;
+	transform: translateX(0);
+}
+
+.popup_msg p {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.popup_msg svg {
+	height: 20px;
+	width: 20px;
+	margin-right: 0.5rem;
+}
+
+.profile_img_wrapper {
+	position: relative;
+	min-width: 65px;
+	max-width: 65px;
+	min-height: 65px;
+	max-height: 65px;
+	padding: 0.25rem !important;
+	margin-right: 1rem;
+	overflow: hidden;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.profile_img_wrapper div {
+	height: 55px;
+}
+
+.profile_img_wrapper img {
+	-webkit-border-radius: 50% !important;
+	-moz-border-radius: 50% !important;
+	-ms-border-radius: 50% !important;
+	-o-border-radius: 50% !important;
+	border-radius: 50% !important;
+}
+
+.name {
+	font-size: var(--h5);
+}
+
+.upload_img {
+	padding-bottom: 2rem;
+	border-bottom: 1px solid var(--gray-border);
+	border-style: dashed;
+	margin: 2rem;
+	margin-top: 1rem;
+	color: var(--primary);
+	font-size: 12px;
+	display: flex;
+	align-items: center;
+	cursor: pointer;
+}
+
+.upload_img svg {
+	min-width: 15px;
+	max-width: 15px;
+	max-height: 15px;
+	margin-left: 0.5rem;
+}
+
+.link_wrapper {
+	display: flex;
+	align-items: center;
+	padding: 0.75rem 2rem;
+	margin: 0.5rem 0;
+	cursor: pointer;
+	-webkit-transition: none;
+	-moz-transition: none;
+	-ms-transition: none;
+	-o-transition: none;
+	transition: none;
+}
+
+.link_wrapper svg {
+	margin-right: 1rem;
+	-webkit-transition: none;
+	-moz-transition: none;
+	-ms-transition: none;
+	-o-transition: none;
+	transition: none;
+	min-width: 25px;
+	max-width: 25px;
+	max-height: 25px;
+}
+
+.link_wrapper:hover {
+	background-color: var(--lite-purple);
+	color: var(--primary);
+}
+
+.subscription svg {
+	fill: var(--gray-icon);
+}
+
+.subscription:hover svg {
+	fill: var(--primary);
+}
+
+.active_link.subscription svg {
+	fill: var(--primary);
+}
+
+.delete_acc:hover {
+	background-color: var(--lite-red);
+	color: var(--red);
+}
+
+.delete_acc:hover svg path {
+	stroke: var(--red) !important;
+	background-color: transparent !important;
+}
+
+.link_wrapper:hover svg path {
+	stroke: var(--primary);
+}
+
+.active_link {
+	background-color: var(--lite-purple) !important;
+	color: var(--primary) !important;
+	position: relative;
+}
+
+.active_link::after {
+	content: '';
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 5px;
+	height: 100%;
+	background-color: var(--primary);
+}
+
+.active_link svg path {
+	stroke: var(--primary);
+}
+
+.active_badge svg {
+	fill: var(--primary);
+	stroke: var(--primary);
+}
+
+.iconWrapper{
+	position: absolute;
+    right: 0%;
+}
+.badge {
+	position: absolute;
+	width: 1.5rem;
+	height: 1.5rem;
+	line-height: 1;
+	-webkit-border-radius: 50%;
+	-moz-border-radius: 50%;
+	-ms-border-radius: 50%;
+	-o-border-radius: 50%;
+	border-radius: 50%;
+	padding: 0.25rem;
+	font-size: 12px !important;
+	text-align: center;
+	bottom: -0.9rem;
+	right: 0.2rem;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	line-height: 12px;
+}
+.signout:hover svg path {
+	stroke: initial;
+	fill: var(--primary);
+}
+
+@media (max-width: 768px) {
+	.badge2 {
+	  right: 5.9rem;
+	}
+  }
+
+@media all and (max-width: 1024px) {
+	.name_wrapper,
+	.upload_img {
+		justify-content: center;
+	}
+	.links_wrapper {
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: center;
+		padding: 1rem;
+		padding-top: 0;
+	}
+
+	.link_wrapper {
+		background-color: var(--gray-section);
+		margin-right: 1rem;
+	}
+
+	.upload_img {
+		margin: 1rem;
+		padding-bottom: 1rem;
+	}
+}
+
+@media all and (max-width: 576px) {
+	.name_wrapper {
+		padding: 1rem;
+	}
+
+	.link_wrapper svg {
+		margin-right: 0.5rem;
+	}
+}
+
+@media all and (max-width: 360px) {
+	.links_wrapper {
+		flex-direction: column;
+		justify-content: center;
+		align-items: center;
+	}
+
+	.link_wrapper {
+		width: 100%;
+	}
+	.popup_msg {
+		right: 3px;
+		padding: 0.45rem;
+	}
+}

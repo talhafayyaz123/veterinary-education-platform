@@ -1,0 +1,62 @@
+.card {
+	padding: 2rem;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+.card:not(:first-of-type) {
+	margin-top: 1rem;
+}
+
+.name {
+	font-size: var(--h5);
+	font-family: 'poppins';
+	font-weight: 500;
+	line-height: 1.3;
+}
+
+.btns_wrapper {
+	display: flex;
+	align-items: center;
+	margin-left: 2rem;
+}
+
+.download {
+	margin-right: 2rem;
+}
+
+@media all and (max-width: 768px) {
+	.card {
+		flex-direction: column;
+		justify-content: flex-start;
+		align-items: flex-start;
+	}
+
+	.btns_wrapper {
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: flex-start;
+		align-items: flex-start;
+		width: initial;
+		margin-left: 0;
+	}
+
+	.btns_wrapper a {
+		margin-top: 1rem;
+	}
+
+	.download {
+		margin-right: 1rem;
+	}
+}
+
+@media all and (max-width: 576px) {
+	.card {
+		padding: 2rem 1rem;
+	}
+
+	.download {
+		margin-right: 1rem;
+	}
+}

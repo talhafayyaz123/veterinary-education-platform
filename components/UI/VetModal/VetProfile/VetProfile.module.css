@@ -1,0 +1,139 @@
+/* .job_detail_wrapper {
+	width: 90%;
+	margin: auto;
+	padding: 30px 0;
+} */
+.img_container {
+	display: grid;
+	grid-template-columns: repeat(2, 1fr);
+	gap: 1.5rem;
+	width: 100%;
+	height: 100%;
+}
+/* .job_detail_text h5 {
+	font-weight: 600;
+} */
+.detailImage {
+	/* width: 100%; */
+	height: max-content !important;
+	/* height: 100%; */
+	/* height: 100%; */
+	/* padding-top: 50%; */
+	/* border-radius: 1rem; */
+	/* position: relative; */
+	/* height: max-content !important; */
+	position: sticky !important;
+	top: 6rem;
+	align-items: flex-start !important;
+}
+
+.headingtxt {
+	font-weight: 600;
+	font-size: 2rem !important;
+	line-height: 2.5rem !important;
+}
+.detailImage img {
+	border-radius: 15px;
+}
+.job_detail_text {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+}
+.heading_wrapper {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	flex-wrap: wrap;
+}
+.share_btn {
+	display: flex;
+	align-items: center;
+	gap: 4px;
+	padding: 6px 12px;
+	border: 1px solid var(--primary);
+	border-radius: 30px;
+}
+.share_btn span {
+	color: var(--primary);
+	font-size: 12px;
+}
+.heading_text {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	gap: 5px;
+}
+/* .heading_wrapper h3 {
+	font-weight: 700;
+} */
+.job_detail_clr_a {
+	color: var(--primary);
+	font-weight: 500 !important;
+	font-size: 20px;
+	margin: 10px 0 15px;
+	word-break: break-all;
+}
+.preview_text {
+	width: 100%;
+	/* max-width: 80%; */
+}
+
+.preview_text h3 strong {
+	font-size: 1rem;
+	color: var(--black);
+}
+
+.job_detail_text p {
+	color: var(--new-gray);
+}
+
+.jobGrid {
+	display: grid;
+	gap: 2rem;
+	grid-template-columns: repeat(3, 1fr);
+	margin-top: 0.5rem;
+	/* justify-content: center; */
+}
+
+/*  */
+.jobs_cards_section {
+	margin-top: 50px;
+}
+.jobs_cards_section p {
+	color: var(--new-gray);
+}
+@media all and (max-width: 768px) {
+	.img_container {
+		grid-template-columns: 1fr;
+	}
+}
+
+@media all and (max-width: 576px) {
+	.preview_text {
+		max-width: 100%;
+	}
+	.heading_text h3 {
+		font-size: 24px;
+	}
+}
+
+@media only screen and (max-width: 768px) {
+	.jobGrid {
+		display: grid;
+		gap: 2rem;
+		grid-template-columns: repeat(2, 1fr);
+		margin-top: 0.5rem;
+		/* justify-content: center; */
+	}
+}
+
+@media only screen and (max-width: 576px) {
+	.jobGrid {
+		display: grid;
+		gap: 2rem;
+		grid-template-columns: repeat(1, 1fr);
+		margin-top: 0.5rem;
+		/* justify-content: center; */
+	}
+}

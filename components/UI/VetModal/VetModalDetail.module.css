@@ -1,0 +1,74 @@
+.vet_main_wrapper {
+	padding: 2rem;
+}
+
+.jobCounter {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	margin-bottom: 2rem;
+}
+
+.tabs_wrapper {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	border: 1px solid var(--primary);
+	border-radius: 30px;
+	padding: 4px;
+}
+
+.tab {
+	/* display: flex;
+	align-items: center; */
+	/* padding: 0.3rem 1.8rem; */
+	/* font-size: 16px; */
+	/* font-weight: 400; */
+	cursor: pointer;
+	/* gap: 0.5rem; */
+	/* border-radius: 30px; */
+	transition: background-color 0.3s ease, color 0.3s ease;
+	/* color: var(--new-gray); */
+	background-color: transparent;
+}
+
+.tab svg {
+	min-width: 16px;
+	margin-left: 0;
+	margin-right: 0.5rem;
+}
+
+.tab:hover svg {
+	transform: none;
+}
+.tab.active {
+	/* background: linear-gradient(90deg, #b277f5, #9c62e5); */
+	color: #fff;
+}
+@media only screen and (max-width: 576px) {
+	.tab {
+		padding: 0.3rem 0.8rem;
+		font-size: 14px;
+	}
+
+	.vet_main_wrapper {
+		padding: 2rem 1rem;
+	}
+}
+
+@media only screen and (max-width: 360px) {
+	.tabs_wrapper {
+		flex-direction: column;
+		padding: 0;
+		border: none;
+	}
+
+	.tab {
+		width: 100%;
+		border: 1px solid var(--gray);
+	}
+
+	.tab:last-of-type {
+		margin-top: 1rem;
+	}
+}

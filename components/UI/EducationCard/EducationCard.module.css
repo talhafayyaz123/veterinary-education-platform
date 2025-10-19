@@ -1,0 +1,48 @@
+.education_card {
+	padding: 1rem;
+	width: 100%;
+}
+
+.education_card:hover {
+	box-shadow: 0 6px 18px var(--dark-shadow);
+}
+
+.wrapper {
+	display: inline-flex;
+	flex-wrap: wrap;
+	align-items: center;
+	margin-top: 0.75rem;
+	width: 100%;
+	line-height: 1.2;
+}
+
+.wrapper span:first-of-type {
+	font-family: 'poppins';
+	font-weight: 500;
+}
+
+.wrapper svg,
+.wrapper span {
+	margin-top: 0.25rem;
+	text-align: left;
+}
+
+.btn_wrapper {
+	display: flex;
+	align-items: center;
+	margin-top: 1rem;
+}
+
+.btn_wrapper svg {
+	min-width: 15px;
+	max-width: 15px;
+	margin-left: 0.25rem;
+}
+
+.btn_wrapper:hover svg {
+	transform: translateX(5px);
+}
+
+.wrapper span:first-of-type {
+	margin-right: 0.25rem;
+}

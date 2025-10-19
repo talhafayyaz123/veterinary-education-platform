@@ -1,0 +1,144 @@
+.locationtxt {
+	display: flex;
+	align-items: center;
+	size: 1.125rem;
+	font-weight: 600;
+	gap: 5px;
+	line-height: 1.625rem;
+}
+
+.location {
+	display: flex;
+	/* flex-wrap: wrap; */
+	align-items: center;
+	/* gap: 0.5rem; */
+	color: var(--new-gray);
+	width: 100%;
+	line-height: 1.3;
+}
+
+.location div {
+	/* word-break: break-word; */
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+}
+
+.location svg {
+	margin-right: 0.25rem;
+	min-width: 16px;
+}
+
+.location button {
+	cursor: text;
+}
+
+.location button:hover {
+	background-image: linear-gradient(to right, #bf2ed1, #b937d5, #b33fd8, #ad46db, #a74cde, #a054e2, #9a5be6, #9362e9, #8a6cee, #8176f1, #797ef3, #7286f5);
+	border-color: var(--secondary);
+	color: var(--white);
+}
+
+.jobCard {
+	position: relative;
+	background-color: var(--white);
+	padding: 1rem;
+	/* border-radius: 1rem; */
+	/* box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); */
+	/* width: 24rem; */
+	text-align: left;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	height: 100%;
+	/* border-bottom: 2px solid var(--primary); */
+}
+
+.wishlist {
+	position: absolute;
+	top: 0.5rem;
+	right: 0.5rem;
+	z-index: 2;
+	cursor: pointer;
+}
+
+.job_img {
+	position: relative;
+}
+
+.img {
+	width: 100%;
+	padding-top: 57.71%;
+	/* height: 10rem;
+	object-fit: cover; */
+	border-radius: 1rem;
+	position: relative;
+}
+
+.img img {
+	border-radius: 15px;
+}
+
+.buttons {
+	display: flex;
+	justify-content: center;
+	margin-top: 1rem;
+	flex-wrap: wrap;
+}
+
+.buttons button:hover svg {
+	transform: none;
+}
+
+.buttons button svg {
+	margin-left: 0;
+	margin-right: 0.25rem;
+}
+
+.loader {
+	margin-left: 0.5rem;
+}
+
+.bestMatchestitle {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+}
+
+.job_info {
+	display: grid;
+	grid-template-columns: 1fr;
+	gap: 1rem;
+	margin-top: 1rem;
+}
+
+.headingtxt {
+	color: var(--primary);
+	margin-top: 0.75rem;
+	margin-bottom: 0.2rem;
+	text-align: center;
+}
+
+.clinicnametxt {
+	color: var(--new-gray);
+	font-size: 1rem;
+	text-align: center;
+}
+
+.location svg {
+	width: 16px;
+	height: 16px;
+}
+
+.location button {
+	margin-left: 0.25rem;
+	text-transform: capitalize;
+	padding: 3px 10px !important;
+}
+
+@media screen and (max-width: 1024px) {
+	.job_info {
+		grid-template-columns: 1fr;
+	}
+}

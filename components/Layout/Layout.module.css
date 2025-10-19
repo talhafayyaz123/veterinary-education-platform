@@ -1,0 +1,40 @@
+.webinar_modal_wrapper {
+	overflow: hidden;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.webinar_modal_wrapper img {
+	border-radius: 15px;
+}
+
+.msg_wrapper {
+	text-align: center;
+	padding: 2rem;
+}
+.modal_wrapper{
+	width: 50%;
+    height: 30%;
+}
+
+.modal_session_wrapper{
+	margin-top: 1rem;
+    font-size: 20px;
+    font-weight: 500;
+}
+
+@media all and (max-height: 600px) and (orientation: landscape) {
+	.modal_img {
+		max-width: 50%;
+	}
+
+}
+
+@media (max-width: 768px) {
+  .modal_wrapper {
+    width: 75%;
+	bottom: 18%;
+    padding: 1rem;
+  }
+}
